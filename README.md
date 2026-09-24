@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Jayasurya M</h1>
 <h3 align="center">A Intermediate frontend and Python developer from India</h3>
 
-- 🌱 I’m completed **MCA** in **RVITM**
+- 🌱 **MCA** At **RVITM**
 - Working As React Developer 
 
 <h3 align="left">Connect with me:</h3>
