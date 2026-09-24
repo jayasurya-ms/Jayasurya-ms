@@ -2,7 +2,7 @@
 <h3 align="center">A Intermediate frontend and Python developer from India</h3>
 
 - 🌱 **MCA** At **RVITM**
-- Working As React Developer 
+- Working As Software Engeneer 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
